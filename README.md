@@ -30,3 +30,7 @@ assert numeric.sum(values) == 12
 ```
 
 [Usage and configuration](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/numpilio/issues)
+
+## License
+
+NumPilio’s source code is [MIT licensed](LICENSE). Built wheels include OpenBLAS with its own BSD notices in `numpilio/_internal/licenses/OpenBLAS.txt`. The wheel metadata lists both licenses.

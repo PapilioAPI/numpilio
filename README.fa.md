@@ -30,3 +30,7 @@ assert numeric.sum(values) == 12
 ```
 
 [راهنمای استفاده و تنظیمات](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/numpilio/issues)
+
+## مجوز
+
+کد NumPilio با [مجوز MIT](LICENSE) ارائه می‌شود. بستهٔ ساخته‌شده شامل OpenBLAS است. مجوزهای BSD آن در `numpilio/_internal/licenses/OpenBLAS.txt` و فرادادهٔ بسته ثبت شده‌اند.
