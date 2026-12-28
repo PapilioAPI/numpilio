@@ -16,7 +16,7 @@ includes the shared library and its license.
 Save this example as `revenue.py` and run `python revenue.py`.
 
 ```python
-import papilio_numeric as numeric
+import numpilio as numeric
 
 prices = numeric.array([150, 200, 125], dtype=numeric.i32)
 quantities = numeric.array([2, 1, 4], dtype=numeric.i32)
@@ -80,7 +80,7 @@ raises `ValueError`; a selected NaN propagates.
 For example, the following works without NumPy:
 
 ```python
-import papilio_numeric as numeric
+import numpilio as numeric
 
 values = numeric.array([-2.0, 3.0, 5.0], dtype=numeric.f32)
 positive = numeric.gt(values, 0)
