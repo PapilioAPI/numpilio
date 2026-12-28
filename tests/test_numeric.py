@@ -3,7 +3,7 @@ from typing import assert_type
 
 import pytest
 
-import papilio_numeric as numeric
+import numpilio as numeric
 
 
 def test_typed_numeric_slice() -> None:

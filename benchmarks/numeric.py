@@ -7,7 +7,7 @@ from timeit import timeit
 
 import numpy as np
 
-import papilio_numeric as numeric
+import numpilio as numeric
 
 
 def timings(

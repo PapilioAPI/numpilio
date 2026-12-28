@@ -3,8 +3,8 @@ requires = ["scikit-build-core>=1.0,<2", "scipy-openblas32==0.3.34.481.6"]
 build-backend = "scikit_build_core.build"
 
 [project]
-name = "papilio-numeric"
-version = "0.1.0"
+name = "numpilio"
+version = "0.1.0.dev0"
 description = "Typed one-dimensional arrays and native numeric operations"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -13,15 +13,15 @@ license-files = ["LICENSE"]
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/PapilioAPI/papilio-numeric"
-Documentation = "https://github.com/PapilioAPI/papilio-numeric/tree/main/docs"
-Issues = "https://github.com/PapilioAPI/papilio-numeric/issues"
+Source = "https://github.com/PapilioAPI/numpilio"
+Documentation = "https://github.com/PapilioAPI/numpilio/tree/main/docs"
+Issues = "https://github.com/PapilioAPI/numpilio/issues"
 
 [tool.scikit-build]
 cmake.version = ">=3.26"
 wheel.py-api = "cp311"
-wheel.packages = ["src/papilio_numeric"]
-sdist.include = ["benchmarks/**", "CMakeLists.txt", "native/**", "bindings/**", "src/**", "docs/**", "assets/**", "tests/**", "*.md", "LICENSE"]
+wheel.packages = ["numpilio"]
+sdist.include = ["benchmarks/**", "CMakeLists.txt", "native/**", "bindings/**", "numpilio/**", "docs/**", "assets/**", "tests/**", "*.md", "LICENSE"]
 
 [dependency-groups]
 test = ["pytest>=9,<10"]
@@ -29,6 +29,7 @@ dev = [{ include-group = "test" }, "ruff>=0.15,<1", "pyright>=1.1.390,<2"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = "--import-mode=importlib"
 
 [tool.ruff]
 target-version = "py311"
@@ -37,6 +38,6 @@ target-version = "py311"
 select = ["E", "F", "I"]
 
 [tool.pyright]
-include = ["src", "tests"]
+include = ["numpilio", "tests"]
 pythonVersion = "3.11"
 typeCheckingMode = "strict"

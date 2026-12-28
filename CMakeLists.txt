@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.26)
-project(papilio_numeric_python LANGUAGES C)
+project(numpilio_python LANGUAGES C)
 
 find_package(Python3 3.11 REQUIRED COMPONENTS Interpreter Development.SABIModule)
 
@@ -31,10 +31,10 @@ Python3_add_library(_core MODULE USE_SABI 3.11 WITH_SOABI
     bindings/buffer.c bindings/core.c bindings/numeric.c bindings/reduce.c
     bindings/scan.c bindings/cast.c bindings/blas.c bindings/quantile.c)
 target_compile_features(_core PRIVATE c_std_11)
-target_link_libraries(_core PRIVATE papilio_numeric)
+target_link_libraries(_core PRIVATE numpilio)
 
 # Keep the loader independent of the temporary Python build environment.
-set(package_dir papilio_numeric/_internal)
+set(package_dir numpilio/_internal)
 if(APPLE)
     set_target_properties(_core PROPERTIES INSTALL_RPATH "@loader_path")
 elseif(UNIX)
