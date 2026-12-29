@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0
+## 0.0.1
 
 Operate on typed numeric arrays with native reductions, scans, quantiles and BLAS routines.
 
@@ -9,4 +9,4 @@ Operate on typed numeric arrays with native reductions, scans, quantiles and BLA
 
 ## Unreleased
 
-- Prepare the independent 0.1.0 package under PapilioAPI.
+- Prepare the independent 0.0.1 package under PapilioAPI.
