@@ -4,7 +4,7 @@ build-backend = "scikit_build_core.build"
 
 [project]
 name = "numpilio"
-version = "0.1.0.dev0"
+version = "0.1.0"
 description = "Typed one-dimensional arrays and native numeric operations"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -41,3 +41,19 @@ select = ["E", "F", "I"]
 include = ["numpilio", "tests"]
 pythonVersion = "3.11"
 typeCheckingMode = "strict"
+
+[tool.flow]
+python = ["3.11", "3.13", "3.14"]
+systems = ["linux", "macos", "windows"]
+wheel-files = ["numpilio/_internal/licenses/OpenBLAS.txt", "numpilio/_internal/*openblas*"]
+
+[tool.cibuildwheel]
+build = "cp311-*"
+skip = "*-musllinux*"
+archs = ["native"]
+test-requires = ["pytest>=9,<10"]
+test-command = "python -m pytest -q {project}/tests"
+
+[tool.cibuildwheel.linux]
+manylinux-x86_64-image = "manylinux_2_28"
+manylinux-aarch64-image = "manylinux_2_28"

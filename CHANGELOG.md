@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0
 
 Operate on typed numeric arrays with native reductions, scans, quantiles and BLAS routines.
 
