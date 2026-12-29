@@ -4,7 +4,7 @@ build-backend = "scikit_build_core.build"
 
 [project]
 name = "numpilio"
-version = "0.1.0"
+version = "0.0.1"
 description = "Typed one-dimensional arrays and native numeric operations"
 readme = "README.md"
 requires-python = ">=3.11"
